@@ -1,0 +1,15 @@
+{
+  "name": "مەتەڵ و نوکتەی کوردی",
+  "short_name": "مەتەڵ و نوکتە",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#13221a",
+  "theme_color": "#13221a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
