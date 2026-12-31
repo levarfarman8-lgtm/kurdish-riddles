@@ -310,7 +310,7 @@
       const st = e.target.checked ? 'running' : 'paused';
       document.getElementById('bgPhoto').style.animationPlayState = st;
       document.querySelector('.rays').style.animationPlayState = st;
-    });
+    }
 
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   </script>
